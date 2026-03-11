@@ -1,0 +1,9 @@
+#what is API?
+#API stands for Application Programming Interface. It is a set of rules and protocols that allows different software applications to communicate with each other. An API defines the methods and data formats that applications can use to request and exchange information. APIs are used to enable integration between different systems, allowing them to work together and share data. They can be used for various purposes, such as accessing web services, connecting to databases, or interacting with hardware devices.
+#types of APIs
+#1. Web APIs: These are APIs that are accessed over the internet using HTTP protocols. They allow applications to interact with web services and retrieve or manipulate data. Examples include RESTful APIs and SOAP APIs.
+#2. Library APIs: These are APIs that are provided by software libraries or frameworks. They allow developers to use pre-built functions and classes to perform specific tasks without having to write the code from scratch. Examples include the Python standard library and third-party libraries like NumPy and Pandas.
+#3. Operating System APIs: These are APIs that are provided by the operating system to allow applications to interact with the underlying hardware and system resources. Examples include the Windows API and the POSIX API.    
+#4. Database APIs: These are APIs that allow applications to interact with databases and perform operations such as querying, inserting, updating, and deleting data. Examples include the SQL API and the MongoDB API. 
+#5. Hardware APIs: These are APIs that allow applications to interact with hardware devices such as printers, cameras, and sensors. Examples include the USB API and the Bluetooth API. 
+#

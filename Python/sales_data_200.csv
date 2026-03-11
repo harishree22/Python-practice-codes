@@ -1,0 +1,201 @@
+Transaction_ID,Date,Product_Category,Quantity,Unit_Price,Total_Revenue,Region
+TRX-1001,2025-02-07,Hardware,4,850.0,3400.0,Asia
+TRX-1002,2025-11-02,Software License,4,150.0,600.0,North America
+TRX-1003,2025-08-03,Software License,3,150.0,450.0,Europe
+TRX-1004,2025-01-07,Hardware,6,850.0,5100.0,Asia
+TRX-1005,2025-11-14,Hardware,4,850.0,3400.0,South America
+TRX-1006,2025-06-30,Hardware,1,850.0,850.0,North America
+TRX-1007,2025-05-31,Software License,6,150.0,900.0,Europe
+TRX-1008,2025-03-24,Consulting,6,300.0,1800.0,South America
+TRX-1009,2025-10-29,Software License,5,150.0,750.0,North America
+TRX-1010,2025-09-23,Consulting,8,300.0,2400.0,North America
+TRX-1011,2025-06-21,Hardware,9,850.0,7650.0,South America
+TRX-1012,2025-06-25,Hardware,5,850.0,4250.0,South America
+TRX-1013,2025-12-17,Hardware,10,850.0,8500.0,Europe
+TRX-1014,2025-09-26,Hardware,6,850.0,5100.0,North America
+TRX-1015,2025-06-07,Cloud Storage,8,50.0,400.0,North America
+TRX-1016,2025-03-16,Software License,10,150.0,1500.0,North America
+TRX-1017,2025-07-04,Hardware,8,850.0,6800.0,South America
+TRX-1018,2025-12-17,Software License,4,150.0,600.0,Europe
+TRX-1019,2025-02-22,Cloud Storage,6,50.0,300.0,Europe
+TRX-1020,2025-10-22,Cloud Storage,6,50.0,300.0,Europe
+TRX-1021,2025-05-26,Hardware,7,850.0,5950.0,Asia
+TRX-1022,2025-11-18,Consulting,5,300.0,1500.0,South America
+TRX-1023,2025-11-16,Consulting,6,300.0,1800.0,South America
+TRX-1024,2025-02-01,Consulting,8,300.0,2400.0,North America
+TRX-1025,2025-06-13,Cloud Storage,6,50.0,300.0,Europe
+TRX-1026,2025-02-05,Cloud Storage,8,50.0,400.0,Asia
+TRX-1027,2025-02-26,Software License,5,150.0,750.0,Europe
+TRX-1028,2025-06-14,Consulting,5,300.0,1500.0,Europe
+TRX-1029,2025-05-08,Consulting,1,300.0,300.0,North America
+TRX-1030,2025-12-29,Software License,7,150.0,1050.0,Europe
+TRX-1031,2025-11-27,Consulting,7,300.0,2100.0,Europe
+TRX-1032,2025-10-03,Consulting,6,300.0,1800.0,Europe
+TRX-1033,2025-10-17,Cloud Storage,4,50.0,200.0,Europe
+TRX-1034,2025-06-10,Consulting,9,300.0,2700.0,Europe
+TRX-1035,2025-03-05,Consulting,5,300.0,1500.0,North America
+TRX-1036,2025-03-19,Software License,9,150.0,1350.0,North America
+TRX-1037,2025-06-09,Consulting,8,300.0,2400.0,South America
+TRX-1038,2025-11-22,Consulting,6,300.0,1800.0,Asia
+TRX-1039,2025-02-08,Software License,5,150.0,750.0,South America
+TRX-1040,2025-08-27,Software License,6,150.0,900.0,South America
+TRX-1041,2025-09-22,Software License,2,150.0,300.0,Asia
+TRX-1042,2025-09-12,Software License,3,150.0,450.0,Asia
+TRX-1043,2025-08-04,Software License,7,150.0,1050.0,North America
+TRX-1044,2025-06-30,Software License,10,150.0,1500.0,Asia
+TRX-1045,2025-05-18,Consulting,2,300.0,600.0,North America
+TRX-1046,2025-02-05,Software License,8,150.0,1200.0,Europe
+TRX-1047,2025-05-14,Hardware,9,850.0,7650.0,Asia
+TRX-1048,2025-01-05,Cloud Storage,8,50.0,400.0,South America
+TRX-1049,2025-06-02,Consulting,8,300.0,2400.0,Europe
+TRX-1050,2025-05-22,Consulting,2,300.0,600.0,North America
+TRX-1051,2025-04-09,Consulting,10,300.0,3000.0,Asia
+TRX-1052,2025-03-25,Consulting,6,300.0,1800.0,Asia
+TRX-1053,2025-09-18,Consulting,4,300.0,1200.0,South America
+TRX-1054,2025-08-04,Cloud Storage,5,50.0,250.0,Europe
+TRX-1055,2025-04-13,Consulting,2,300.0,600.0,North America
+TRX-1056,2025-05-18,Consulting,10,300.0,3000.0,North America
+TRX-1057,2025-05-27,Consulting,5,300.0,1500.0,Europe
+TRX-1058,2025-11-18,Hardware,2,850.0,1700.0,North America
+TRX-1059,2025-01-20,Consulting,10,300.0,3000.0,Asia
+TRX-1060,2025-11-12,Software License,5,150.0,750.0,North America
+TRX-1061,2025-04-07,Consulting,8,300.0,2400.0,Asia
+TRX-1062,2025-02-03,Consulting,9,300.0,2700.0,Asia
+TRX-1063,2025-12-01,Cloud Storage,3,50.0,150.0,North America
+TRX-1064,2025-03-05,Hardware,6,850.0,5100.0,North America
+TRX-1065,2025-11-22,Hardware,9,850.0,7650.0,North America
+TRX-1066,2025-08-09,Hardware,4,850.0,3400.0,North America
+TRX-1067,2025-09-04,Consulting,6,300.0,1800.0,Europe
+TRX-1068,2025-09-19,Software License,7,150.0,1050.0,South America
+TRX-1069,2025-11-24,Cloud Storage,8,50.0,400.0,Asia
+TRX-1070,2025-05-14,Cloud Storage,3,50.0,150.0,South America
+TRX-1071,2025-09-03,Software License,1,150.0,150.0,Asia
+TRX-1072,2025-12-30,Consulting,4,300.0,1200.0,North America
+TRX-1073,2025-12-29,Software License,8,150.0,1200.0,South America
+TRX-1074,2025-09-16,Software License,9,150.0,1350.0,Europe
+TRX-1075,2025-10-29,Consulting,9,300.0,2700.0,North America
+TRX-1076,2025-11-19,Hardware,1,850.0,850.0,North America
+TRX-1077,2025-05-14,Hardware,10,850.0,8500.0,South America
+TRX-1078,2025-08-11,Software License,2,150.0,300.0,North America
+TRX-1079,2025-07-16,Consulting,1,300.0,300.0,Asia
+TRX-1080,2025-01-26,Consulting,5,300.0,1500.0,South America
+TRX-1081,2025-04-14,Consulting,10,300.0,3000.0,North America
+TRX-1082,2025-12-16,Software License,9,150.0,1350.0,Europe
+TRX-1083,2025-10-16,Software License,1,150.0,150.0,North America
+TRX-1084,2025-01-14,Software License,9,150.0,1350.0,South America
+TRX-1085,2025-11-30,Cloud Storage,9,50.0,450.0,Asia
+TRX-1086,2025-01-30,Software License,10,150.0,1500.0,South America
+TRX-1087,2025-12-05,Consulting,6,300.0,1800.0,Asia
+TRX-1088,2025-12-15,Software License,3,150.0,450.0,North America
+TRX-1089,2025-03-04,Hardware,5,850.0,4250.0,South America
+TRX-1090,2025-03-17,Hardware,5,850.0,4250.0,Asia
+TRX-1091,2025-11-14,Consulting,4,300.0,1200.0,South America
+TRX-1092,2025-04-13,Cloud Storage,5,50.0,250.0,Asia
+TRX-1093,2025-08-31,Consulting,5,300.0,1500.0,South America
+TRX-1094,2025-05-13,Software License,5,150.0,750.0,Europe
+TRX-1095,2025-10-18,Software License,10,150.0,1500.0,Europe
+TRX-1096,2025-04-16,Cloud Storage,5,50.0,250.0,Asia
+TRX-1097,2025-08-09,Software License,6,150.0,900.0,North America
+TRX-1098,2025-01-10,Software License,7,150.0,1050.0,Asia
+TRX-1099,2025-05-14,Cloud Storage,2,50.0,100.0,North America
+TRX-1100,2025-03-17,Consulting,9,300.0,2700.0,North America
+TRX-1101,2025-05-04,Hardware,2,850.0,1700.0,Asia
+TRX-1102,2025-06-22,Hardware,9,850.0,7650.0,Europe
+TRX-1103,2025-09-26,Software License,5,150.0,750.0,Asia
+TRX-1104,2025-11-24,Consulting,5,300.0,1500.0,Asia
+TRX-1105,2025-11-27,Cloud Storage,7,50.0,350.0,North America
+TRX-1106,2025-12-27,Consulting,1,300.0,300.0,North America
+TRX-1107,2025-11-27,Consulting,6,300.0,1800.0,Asia
+TRX-1108,2025-12-25,Software License,6,150.0,900.0,North America
+TRX-1109,2025-12-07,Cloud Storage,9,50.0,450.0,Asia
+TRX-1110,2025-07-18,Hardware,9,850.0,7650.0,Europe
+TRX-1111,2025-01-19,Consulting,7,300.0,2100.0,Asia
+TRX-1112,2025-06-18,Software License,1,150.0,150.0,South America
+TRX-1113,2025-02-15,Software License,3,150.0,450.0,North America
+TRX-1114,2025-07-29,Cloud Storage,7,50.0,350.0,Europe
+TRX-1115,2025-09-25,Consulting,4,300.0,1200.0,South America
+TRX-1116,2025-09-19,Software License,5,150.0,750.0,North America
+TRX-1117,2025-06-15,Consulting,2,300.0,600.0,Europe
+TRX-1118,2025-03-30,Hardware,6,850.0,5100.0,Asia
+TRX-1119,2025-03-14,Hardware,6,850.0,5100.0,South America
+TRX-1120,2025-09-03,Consulting,9,300.0,2700.0,South America
+TRX-1121,2025-05-20,Consulting,7,300.0,2100.0,Europe
+TRX-1122,2025-11-01,Consulting,2,300.0,600.0,Europe
+TRX-1123,2025-02-09,Cloud Storage,9,50.0,450.0,Asia
+TRX-1124,2025-05-24,Software License,9,150.0,1350.0,Asia
+TRX-1125,2025-02-07,Cloud Storage,10,50.0,500.0,Europe
+TRX-1126,2025-10-29,Hardware,10,850.0,8500.0,Europe
+TRX-1127,2025-04-23,Hardware,2,850.0,1700.0,South America
+TRX-1128,2025-01-05,Cloud Storage,9,50.0,450.0,South America
+TRX-1129,2025-07-24,Cloud Storage,9,50.0,450.0,Europe
+TRX-1130,2025-06-06,Cloud Storage,1,50.0,50.0,Europe
+TRX-1131,2025-06-26,Software License,9,150.0,1350.0,Asia
+TRX-1132,2025-11-23,Software License,8,150.0,1200.0,South America
+TRX-1133,2025-02-01,Hardware,1,850.0,850.0,Asia
+TRX-1134,2025-12-25,Software License,8,150.0,1200.0,Asia
+TRX-1135,2025-11-16,Cloud Storage,1,50.0,50.0,Asia
+TRX-1136,2025-03-08,Cloud Storage,4,50.0,200.0,Europe
+TRX-1137,2025-10-25,Software License,6,150.0,900.0,Europe
+TRX-1138,2025-06-16,Software License,1,150.0,150.0,Asia
+TRX-1139,2025-07-17,Consulting,7,300.0,2100.0,Europe
+TRX-1140,2025-06-07,Consulting,1,300.0,300.0,South America
+TRX-1141,2025-07-19,Software License,10,150.0,1500.0,Asia
+TRX-1142,2025-12-24,Consulting,7,300.0,2100.0,North America
+TRX-1143,2025-12-13,Consulting,8,300.0,2400.0,Europe
+TRX-1144,2025-11-24,Cloud Storage,3,50.0,150.0,Europe
+TRX-1145,2025-03-17,Cloud Storage,3,50.0,150.0,South America
+TRX-1146,2025-06-14,Consulting,5,300.0,1500.0,South America
+TRX-1147,2025-04-14,Cloud Storage,2,50.0,100.0,North America
+TRX-1148,2025-04-11,Cloud Storage,4,50.0,200.0,North America
+TRX-1149,2025-07-20,Consulting,4,300.0,1200.0,North America
+TRX-1150,2025-12-25,Hardware,3,850.0,2550.0,Asia
+TRX-1151,2025-12-12,Software License,10,150.0,1500.0,Asia
+TRX-1152,2025-09-02,Consulting,9,300.0,2700.0,Asia
+TRX-1153,2025-02-06,Consulting,8,300.0,2400.0,Asia
+TRX-1154,2025-07-01,Consulting,4,300.0,1200.0,South America
+TRX-1155,2025-08-12,Consulting,7,300.0,2100.0,North America
+TRX-1156,2025-01-29,Software License,2,150.0,300.0,Europe
+TRX-1157,2025-09-05,Cloud Storage,7,50.0,350.0,South America
+TRX-1158,2025-12-19,Software License,3,150.0,450.0,Europe
+TRX-1159,2025-05-31,Cloud Storage,1,50.0,50.0,Europe
+TRX-1160,2025-01-16,Software License,3,150.0,450.0,South America
+TRX-1161,2025-01-19,Software License,2,150.0,300.0,Europe
+TRX-1162,2025-12-10,Cloud Storage,10,50.0,500.0,North America
+TRX-1163,2025-08-03,Cloud Storage,7,50.0,350.0,North America
+TRX-1164,2025-10-03,Software License,5,150.0,750.0,Asia
+TRX-1165,2025-01-26,Consulting,4,300.0,1200.0,Europe
+TRX-1166,2025-03-08,Cloud Storage,8,50.0,400.0,North America
+TRX-1167,2025-12-21,Consulting,5,300.0,1500.0,Europe
+TRX-1168,2025-12-06,Consulting,4,300.0,1200.0,Europe
+TRX-1169,2025-10-14,Consulting,10,300.0,3000.0,North America
+TRX-1170,2025-03-24,Hardware,10,850.0,8500.0,North America
+TRX-1171,2025-03-06,Software License,1,150.0,150.0,North America
+TRX-1172,2025-11-26,Hardware,2,850.0,1700.0,Asia
+TRX-1173,2025-03-28,Cloud Storage,4,50.0,200.0,North America
+TRX-1174,2025-05-06,Consulting,7,300.0,2100.0,Europe
+TRX-1175,2025-11-24,Cloud Storage,3,50.0,150.0,North America
+TRX-1176,2025-08-26,Software License,8,150.0,1200.0,South America
+TRX-1177,2025-03-21,Software License,9,150.0,1350.0,South America
+TRX-1178,2025-11-13,Software License,9,150.0,1350.0,North America
+TRX-1179,2025-07-29,Hardware,5,850.0,4250.0,North America
+TRX-1180,2025-08-20,Consulting,4,300.0,1200.0,Asia
+TRX-1181,2025-12-02,Consulting,8,300.0,2400.0,Asia
+TRX-1182,2025-07-28,Hardware,7,850.0,5950.0,North America
+TRX-1183,2025-02-05,Hardware,9,850.0,7650.0,Europe
+TRX-1184,2025-11-27,Cloud Storage,5,50.0,250.0,Asia
+TRX-1185,2025-04-18,Consulting,1,300.0,300.0,Europe
+TRX-1186,2025-11-23,Cloud Storage,5,50.0,250.0,Europe
+TRX-1187,2025-02-26,Software License,7,150.0,1050.0,Asia
+TRX-1188,2025-11-25,Hardware,4,850.0,3400.0,Asia
+TRX-1189,2025-06-04,Hardware,7,850.0,5950.0,Europe
+TRX-1190,2025-05-30,Consulting,3,300.0,900.0,Asia
+TRX-1191,2025-06-15,Cloud Storage,5,50.0,250.0,Europe
+TRX-1192,2025-10-09,Cloud Storage,1,50.0,50.0,Asia
+TRX-1193,2025-07-12,Cloud Storage,10,50.0,500.0,South America
+TRX-1194,2025-03-25,Cloud Storage,6,50.0,300.0,Asia
+TRX-1195,2025-02-04,Consulting,6,300.0,1800.0,Asia
+TRX-1196,2025-06-07,Hardware,7,850.0,5950.0,North America
+TRX-1197,2025-08-24,Hardware,5,850.0,4250.0,North America
+TRX-1198,2025-10-10,Cloud Storage,1,50.0,50.0,North America
+TRX-1199,2025-04-11,Hardware,1,850.0,850.0,North America
+TRX-1200,2025-11-06,Cloud Storage,6,50.0,300.0,Asia
